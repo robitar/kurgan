@@ -7,7 +7,7 @@ export const assetsDir = "assets";
 export const wwwroot = `${assetsDir}/wwwroot`;
 
 const programEntryFile = 'Program.fs.js';
-const programEntryPoint = `${srcDir}/Kurgan.Web/${programEntryFile}`;
+const programEntryPoint = `${srcDir}/Smm/${programEntryFile}`;
 
 export const config = {
 	entryPoints: [

@@ -10,6 +10,6 @@
     <PackageReference Update="FSharp.Core" Version="10.0.100" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Kurgan.Core\Kurgan.Core.fsproj" />
+    <ProjectReference Include="..\Kurgan.App\Kurgan.App.fsproj" />
   </ItemGroup>
 </Project>

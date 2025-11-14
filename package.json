@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "clean": "dotnet fable clean ./ --yes && node ./build/clean.js",
-    "build": "dotnet fable ./src/Kurgan.Web --configuration Release -s && node ./build/dist.js",
-    "start": "dotnet fable watch ./src/Kurgan.Web -s --run node ./build/serve.js"
+    "build": "dotnet fable ./src/Smm --configuration Release -s && node ./build/dist.js",
+    "start": "dotnet fable watch ./src/Smm -s --run node ./build/serve.js"
   },
   "author": "",
   "license": "ISC",
