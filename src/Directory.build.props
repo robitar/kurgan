@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <WarnOn>3390;$(WarnOn)</WarnOn>
+    <NoWarn>3560;3536;$(NoWarn)</NoWarn>
+  </PropertyGroup>
+</Project>

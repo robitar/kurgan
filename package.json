@@ -1,0 +1,21 @@
+{
+  "name": "kurgan",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "clean": "dotnet fable clean ./ --yes && node ./build/clean.js",
+    "build": "dotnet fable ./src/Kurgan.Web --configuration Release -s && node ./build/dist.js",
+    "start": "dotnet fable watch ./src/Kurgan.Web -s --run node ./build/serve.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mobx": "^6.15.0"
+  },
+  "devDependencies": {
+    "del": "^8.0.0",
+    "esbuild": "^0.27.0",
+    "recursive-copy": "^2.0.14"
+  }
+}
